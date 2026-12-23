@@ -2,7 +2,6 @@
 # Flask App Checking again bcz indentaion error
 from flask import Flask, render_template
 
-
 app = Flask(__name__)
 
 
