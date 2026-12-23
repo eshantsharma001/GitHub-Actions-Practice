@@ -13,4 +13,4 @@ jobs:
     # This step will automatically clone the code of the current branch into the runner
     steps:
       - name: Checkout/clone the code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
